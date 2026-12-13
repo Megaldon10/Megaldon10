@@ -6,11 +6,11 @@ I enjoy simulating flow in different environments and conditions and learning ne
 
 My main tech stack is MATLAB, C++, Arduino, SolidWorks, Python, OpenFOAM, ParaView, GMSH and Google Suite/Office.
 
-Currently, out of the projects I have built, my personal favourites are the airfoil TAT and DVM simulator and the Taylor-Maccoll flow simulator (That's why they are pinned :D).
+Currently, out of the projects I have built, my personal favourites are the *airfoil TAT and DVM simulator* and the *Taylor-Maccoll flow simulator* (That's why they are pinned :D).
 
 I'm just starting on GitHub, but I've heard great things about it, and I'm excited to partake in this mission.
 
-Fun facts:
+**Fun facts:**
  - I love playing videogames (League of Legends: top 0.3%, Geometry Dash: Beating Extreme Demons)
  - I have two cats (Karma and Guetta).
  - I'm a beginner at the gym. 
