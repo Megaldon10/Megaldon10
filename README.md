@@ -11,9 +11,9 @@ Currently, out of the projects I have built, my personal favourites are the *air
 I'm just starting on GitHub, but I've heard great things about it, and I'm excited to partake in this mission.
 
 **Fun facts:**
- - I love playing videogames (League of Legends: top 0.3%, Geometry Dash: Beating Extreme Demons)
- - I have two cats (Karma and Guetta).
- - I'm a beginner at the gym. 
+ - 🎮 I love playing videogames (League of Legends: top 0.3%, Geometry Dash: Beating Extreme Demons)
+ - 🐈 I have two cats (Karma and Guetta).
+ - 💪 I'm a beginner at the gym. 
 <!--
 **Megaldon10/Megaldon10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
